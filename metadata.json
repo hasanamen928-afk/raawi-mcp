@@ -1,0 +1,6 @@
+{
+  "name": "راوي — استوديو السرد والتعليق الصوتي",
+  "description": "استوديو احترافي لتحضير النصوص القصصية العربية بالتشكيل الدقيق وضبط الآيات الكريمة وتوليد تعليق صوتي موحّد بصوت الراوي مع التصدير المجمّع.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
